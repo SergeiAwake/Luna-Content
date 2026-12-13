@@ -1,0 +1,340 @@
+{
+  "practices": [
+    {
+      "id": "med_contemplation_0",
+      "title": {
+        "ru": "Осознание дыхания",
+        "en": "Awareness of breathing"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Созерцание · 3 мин",
+        "en": "Contemplation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 3,
+      "epochId": 0,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-0-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-0-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_contemplation_1",
+      "title": {
+        "ru": "Счёт дыхания",
+        "en": "Counting breaths"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Созерцание · 5 мин",
+        "en": "Contemplation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 5,
+      "epochId": 1,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-1-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-1-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_contemplation_2",
+      "title": {
+        "ru": "Непрерывное наблюдение дыхания",
+        "en": "Following the breath"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Созерцание · 7 мин",
+        "en": "Contemplation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 7,
+      "epochId": 2,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-2-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-2-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_contemplation_3",
+      "title": {
+        "ru": "Осознание тела",
+        "en": "Body awareness"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Созерцание · 10 мин",
+        "en": "Contemplation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 10,
+      "epochId": 3,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-3-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-3-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_contemplation_4",
+      "title": {
+        "ru": "Глубокое расслабление тела",
+        "en": "Deep relaxation"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Созерцание · 12 мин",
+        "en": "Contemplation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 12,
+      "epochId": 4,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-4-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-4-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_contemplation_5",
+      "title": {
+        "ru": "Наблюдение за мыслями и чувствами",
+        "en": "Thoughts and feelings"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Созерцание · 15 мин",
+        "en": "Contemplation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 15,
+      "epochId": 5,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-5-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-5-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_contemplation_6",
+      "title": {
+        "ru": "Осознание себя целиком",
+        "en": "Whole-body awareness"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Созерцание · 20 мин",
+        "en": "Contemplation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 20,
+      "epochId": 6,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-6-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-6-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_contemplation_7",
+      "title": {
+        "ru": "Я есть",
+        "en": "I am"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Созерцание · 25 мин",
+        "en": "Contemplation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 25,
+      "epochId": 7,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-7-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/contemplation-ru-v1/luna-7-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    }
+  ]
+}
