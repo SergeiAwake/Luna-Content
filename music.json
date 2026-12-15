@@ -1,1 +1,68 @@
-{"music": []}
+{
+  "music": [
+    {
+      "id": "music_aurora_stillness",
+      "contentType": "SOUNDSCAPE",
+      "title": {
+        "ru": "Северное сияние",
+        "en": "Aurora Stillness"
+      },
+      "subtitle": {
+        "ru": "Luna Original · 14 мин",
+        "en": "Luna Original · 14 min"
+      },
+      "imageUrl": "",
+      "audioUrl": "https://github.com/SergeiAwake/Luna-Content/releases/download/music-v1/music_aurora_stillness.mp3",
+      "durationMinutes": 14,
+      "isLanguageAgnostic": true
+    },
+    {
+      "id": "music_dark_glow",
+      "contentType": "SOUNDSCAPE",
+      "title": {
+        "ru": "Ночные горы",
+        "en": "The Dark Glow of the Mountains"
+      },
+      "subtitle": {
+        "ru": "Chris Zabriskie · 13 мин",
+        "en": "Chris Zabriskie · 13 min"
+      },
+      "imageUrl": "",
+      "audioUrl": "https://github.com/SergeiAwake/Luna-Content/releases/download/music-v1/music_dark_glow.mp3",
+      "durationMinutes": 13,
+      "isLanguageAgnostic": true
+    },
+    {
+      "id": "music_shadows_and_dust",
+      "contentType": "SOUNDSCAPE",
+      "title": {
+        "ru": "Звёздная пыль",
+        "en": "Shadows and Dust"
+      },
+      "subtitle": {
+        "ru": "Scott Buckley · 12 мин",
+        "en": "Scott Buckley · 12 min"
+      },
+      "imageUrl": "",
+      "audioUrl": "https://github.com/SergeiAwake/Luna-Content/releases/download/music-v1/music_shadows_and_dust.mp3",
+      "durationMinutes": 12,
+      "isLanguageAgnostic": true
+    },
+    {
+      "id": "music_permafrost",
+      "contentType": "SOUNDSCAPE",
+      "title": {
+        "ru": "Тихое дыхание севера",
+        "en": "Permafrost"
+      },
+      "subtitle": {
+        "ru": "Scott Buckley · 14 мин",
+        "en": "Scott Buckley · 14 min"
+      },
+      "imageUrl": "",
+      "audioUrl": "https://github.com/SergeiAwake/Luna-Content/releases/download/music-v1/music_permafrost.mp3",
+      "durationMinutes": 14,
+      "isLanguageAgnostic": true
+    }
+  ]
+}

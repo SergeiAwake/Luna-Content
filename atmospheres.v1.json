@@ -1,0 +1,737 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "atmo_rain",
+      "title": {
+        "ru": "Тихий дождь",
+        "en": "Quiet Rain"
+      },
+      "iconKey": "rain",
+      "sortOrder": 0,
+      "defaultVariantId": "rain_window",
+      "variants": [
+        {
+          "id": "rain_window",
+          "title": {
+            "ru": "Дождь у окна",
+            "en": "Rain by the window"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_rain_window.ogg",
+          "version": 1,
+          "durationMs": 22010,
+          "byteSize": 469887,
+          "sha256": "ca959f33042612b2ea6eb44cb880231146a2aaabcfcf5c7413839966bbce888b",
+          "codec": "ogg",
+          "integratedLufs": -24.3,
+          "truePeakDbtp": -2.15,
+          "creditsId": "atmo_rain_window"
+        },
+        {
+          "id": "rain_leaves",
+          "title": {
+            "ru": "Дождь по листьям",
+            "en": "Rain on leaves"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_rain_leaves.ogg",
+          "version": 1,
+          "durationMs": 20830,
+          "byteSize": 463551,
+          "sha256": "98ab4082ebd516ffc228c0468b84d143ca33b2eceff2f6587ffe752e86afec63",
+          "codec": "ogg",
+          "integratedLufs": -24.35,
+          "truePeakDbtp": -3.1,
+          "creditsId": "atmo_rain_leaves"
+        },
+        {
+          "id": "rain_roof",
+          "title": {
+            "ru": "Дождь по черепице",
+            "en": "Soft rain on roof"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_rain_roof.ogg",
+          "version": 1,
+          "durationMs": 26940,
+          "byteSize": 515870,
+          "sha256": "bd33ddef10ce1cace940cca6faa4172222a6d91bcd4c058d81bd17174571d6cb",
+          "codec": "ogg",
+          "integratedLufs": -24.32,
+          "truePeakDbtp": -2.66,
+          "creditsId": "atmo_rain_roof"
+        },
+        {
+          "id": "rain_garden",
+          "title": {
+            "ru": "Тихий садовый дождь",
+            "en": "Quiet garden rain"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_rain_garden.ogg",
+          "version": 1,
+          "durationMs": 23350,
+          "byteSize": 234540,
+          "sha256": "2294a6a5ec1d441e8964ecc4330dddd7f06a85a6810574090fad28e0e17fbcab",
+          "codec": "ogg",
+          "integratedLufs": -24.36,
+          "truePeakDbtp": -2.12,
+          "creditsId": "atmo_rain_garden"
+        }
+      ]
+    },
+    {
+      "id": "atmo_cat",
+      "title": {
+        "ru": "Кот",
+        "en": "Cat"
+      },
+      "iconKey": "cat",
+      "sortOrder": 1,
+      "defaultVariantId": "cat_deep",
+      "variants": [
+        {
+          "id": "cat_deep",
+          "title": {
+            "ru": "Кот урчит",
+            "en": "Purring cat"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_cat_deep.ogg",
+          "version": 1,
+          "durationMs": 58200,
+          "byteSize": 712611,
+          "sha256": "dda232ddd5f97f5e9da910d1767ec7b262cc0d9efbc0f3a4a3ed6905e7918d29",
+          "codec": "ogg",
+          "integratedLufs": -24.02,
+          "truePeakDbtp": -6.28,
+          "creditsId": "atmo_cat_deep"
+        },
+        {
+          "id": "cat_eat",
+          "title": {
+            "ru": "Кот ест",
+            "en": "Cat eating"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_cat_eat.ogg",
+          "version": 1,
+          "durationMs": 16213,
+          "byteSize": 369269,
+          "sha256": "f8ede921566c451a9f0d870636a4c57d9231eee2aed3133480c193858a36f8d0",
+          "codec": "ogg",
+          "integratedLufs": -24.44,
+          "truePeakDbtp": -2.05,
+          "creditsId": "atmo_cat_eat"
+        },
+        {
+          "id": "cat_sleep",
+          "title": {
+            "ru": "Кот спит",
+            "en": "Sleeping cat"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_cat_sleep.ogg",
+          "version": 1,
+          "durationMs": 42453,
+          "byteSize": 601036,
+          "sha256": "de761c529e5b78a9b0c813a75665eaecbe541925dcc61d80b1ac5c6f48703f7f",
+          "codec": "ogg",
+          "integratedLufs": -24.2,
+          "truePeakDbtp": -2.27,
+          "creditsId": "atmo_cat_sleep"
+        },
+        {
+          "id": "cat_meow",
+          "title": {
+            "ru": "Кот мяукает",
+            "en": "Cat meowing"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_cat_meow.ogg",
+          "version": 1,
+          "durationMs": 9729,
+          "byteSize": 178732,
+          "sha256": "6d2cabef411f69180edf5514b8104e1368b2b11874d4bc33b4fb3ccaea3e9da9",
+          "codec": "ogg",
+          "integratedLufs": -24.0,
+          "truePeakDbtp": -11.01,
+          "creditsId": "atmo_cat_meow"
+        }
+      ]
+    },
+    {
+      "id": "atmo_train",
+      "title": {
+        "ru": "Поезд",
+        "en": "Train"
+      },
+      "iconKey": "train",
+      "sortOrder": 2,
+      "defaultVariantId": "train_wheels",
+      "variants": [
+        {
+          "id": "train_wheels",
+          "title": {
+            "ru": "Ритмичный стук колёс",
+            "en": "Steady wheel rhythm"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_train_wheels.ogg",
+          "version": 1,
+          "durationMs": 57560,
+          "byteSize": 526350,
+          "sha256": "420c5ba63a12d7b5b0e5d7965ec8e8a0032cb51bcff8fb11cd7a338ea8ec75f0",
+          "codec": "ogg",
+          "integratedLufs": -24.2,
+          "truePeakDbtp": -7.8,
+          "creditsId": "atmo_train_wheels"
+        },
+        {
+          "id": "train_sleeper",
+          "title": {
+            "ru": "Внутри поезда",
+            "en": "Inside the train"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_train_sleeper.ogg",
+          "version": 1,
+          "durationMs": 58920,
+          "byteSize": 1084726,
+          "sha256": "a119420528a15b12a4d8c7204fdff31d29b29b95a98d7e87d67ffea4edd03318",
+          "codec": "ogg",
+          "integratedLufs": -24.1,
+          "truePeakDbtp": -3.79,
+          "creditsId": "atmo_train_sleeper"
+        },
+        {
+          "id": "train_passing",
+          "title": {
+            "ru": "Проезжающий поезд",
+            "en": "Passing train"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_train_passing.ogg",
+          "version": 1,
+          "durationMs": 30000,
+          "byteSize": 489829,
+          "sha256": "bbc538bb413bd285b8f1e47c5ba112441845c54075afbe248ac829fff82e9f0b",
+          "codec": "ogg",
+          "integratedLufs": -24.19,
+          "truePeakDbtp": -7.33,
+          "creditsId": "atmo_train_passing"
+        },
+        {
+          "id": "train_horn",
+          "title": {
+            "ru": "Далёкие гудки",
+            "en": "Distant train horn"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_train_horn.ogg",
+          "version": 1,
+          "durationMs": 42000,
+          "byteSize": 667492,
+          "sha256": "1bb31e677ed540f55152a426595a15f83ce1187ec8e69dfdf60fd8ef29810c8c",
+          "codec": "ogg",
+          "integratedLufs": -24.12,
+          "truePeakDbtp": -6.77,
+          "creditsId": "atmo_train_horn"
+        }
+      ]
+    },
+    {
+      "id": "atmo_ocean",
+      "title": {
+        "ru": "Волны",
+        "en": "Waves"
+      },
+      "iconKey": "ocean",
+      "sortOrder": 3,
+      "defaultVariantId": "ocean_calm",
+      "variants": [
+        {
+          "id": "ocean_calm",
+          "title": {
+            "ru": "Океан",
+            "en": "Ocean"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_ocean_calm.ogg",
+          "version": 1,
+          "durationMs": 61130,
+          "byteSize": 939794,
+          "sha256": "8d2500a2131ac2874a1863bf6dbb97516997ab63bfc61d0260a0c1e7f8cab613",
+          "codec": "ogg",
+          "integratedLufs": -24.3,
+          "truePeakDbtp": -8.23,
+          "creditsId": "atmo_ocean_calm"
+        },
+        {
+          "id": "ocean_shore",
+          "title": {
+            "ru": "Озеро",
+            "en": "Lake"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_ocean_shore.ogg",
+          "version": 1,
+          "durationMs": 28000,
+          "byteSize": 622193,
+          "sha256": "834b2f7c0843cbd9005f1c14dd9bd09f20dc0b86bea80390ab306a5c17ae67e9",
+          "codec": "ogg",
+          "integratedLufs": -24.07,
+          "truePeakDbtp": -11.44,
+          "creditsId": "atmo_ocean_shore"
+        },
+        {
+          "id": "ocean_wash",
+          "title": {
+            "ru": "Тихие волны",
+            "en": "Gentle waves"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_ocean_wash.ogg",
+          "version": 1,
+          "durationMs": 27465,
+          "byteSize": 463799,
+          "sha256": "10a14ae27fc7b6744afa52fd598b87277d3aacd0a5d8a5a7e4e289d64740c4c2",
+          "codec": "ogg",
+          "integratedLufs": -24.26,
+          "truePeakDbtp": -13.24,
+          "creditsId": "atmo_ocean_wash"
+        },
+        {
+          "id": "ocean_foam",
+          "title": {
+            "ru": "Пенящиеся волны",
+            "en": "Foaming waves"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_ocean_foam.ogg",
+          "version": 1,
+          "durationMs": 57000,
+          "byteSize": 877466,
+          "sha256": "ad51ab8b6b956b146abc0bb56fd24b81fc1875bcbc60110e9486ae8cf6b08f63",
+          "codec": "ogg",
+          "integratedLufs": -24.43,
+          "truePeakDbtp": -7.82,
+          "creditsId": "atmo_ocean_foam"
+        }
+      ]
+    },
+    {
+      "id": "atmo_vinyl",
+      "title": {
+        "ru": "Винил",
+        "en": "Vinyl Crackle"
+      },
+      "iconKey": "vinyl",
+      "sortOrder": 4,
+      "defaultVariantId": "vinyl_groove",
+      "variants": [
+        {
+          "id": "vinyl_groove",
+          "title": {
+            "ru": "Чистая канавка пластинки",
+            "en": "Blank groove warmth"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_vinyl_groove.ogg",
+          "version": 1,
+          "durationMs": 57830,
+          "byteSize": 1803029,
+          "sha256": "b25daa798a04dd729165494adbda757a56edabd4a25fdeec640fb5b40f0fac7c",
+          "codec": "ogg",
+          "integratedLufs": -24.39,
+          "truePeakDbtp": -2.08,
+          "creditsId": "atmo_vinyl_groove"
+        },
+        {
+          "id": "vinyl_33rpm",
+          "title": {
+            "ru": "Лёгкий треск 33 об/мин",
+            "en": "33 RPM subtle crackle"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_vinyl_33rpm.ogg",
+          "version": 1,
+          "durationMs": 61970,
+          "byteSize": 1448289,
+          "sha256": "0acb66c15b407a3f7da3ec096c8d899ed057c40918b9f98a03ff4a0a7960d34e",
+          "codec": "ogg",
+          "integratedLufs": -24.26,
+          "truePeakDbtp": -2.6,
+          "creditsId": "atmo_vinyl_33rpm"
+        },
+        {
+          "id": "vinyl_stereo",
+          "title": {
+            "ru": "Тёплая виниловая поверхность",
+            "en": "Warm stereo surface"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_vinyl_stereo.ogg",
+          "version": 1,
+          "durationMs": 62797,
+          "byteSize": 1488993,
+          "sha256": "20aeac66eaa24391ed383ef552296bfd9ade715be28b868c29938cfc24714951",
+          "codec": "ogg",
+          "integratedLufs": -24.36,
+          "truePeakDbtp": -2.38,
+          "creditsId": "atmo_vinyl_stereo"
+        }
+      ]
+    },
+    {
+      "id": "atmo_fire",
+      "title": {
+        "ru": "Огонь и камин",
+        "en": "Fire & Hearth"
+      },
+      "iconKey": "fire",
+      "sortOrder": 5,
+      "defaultVariantId": "fire_hearth",
+      "variants": [
+        {
+          "id": "fire_hearth",
+          "title": {
+            "ru": "Домашний камин",
+            "en": "Hearth fireplace"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_fire_hearth.ogg",
+          "version": 1,
+          "durationMs": 22040,
+          "byteSize": 493910,
+          "sha256": "67ffe8b61c9eadf33e2cee3ab9aed86304c1d753a63517d3f5b579f10bc30604",
+          "codec": "ogg",
+          "integratedLufs": -24.1,
+          "truePeakDbtp": -3.75,
+          "creditsId": "atmo_fire_hearth"
+        },
+        {
+          "id": "fire_stove",
+          "title": {
+            "ru": "Тихий огонь в печи",
+            "en": "Wood stove embers"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_fire_stove.ogg",
+          "version": 1,
+          "durationMs": 22700,
+          "byteSize": 568785,
+          "sha256": "044adbbd9fc6494184405fe3f7918e0fa302c43a31bb10a19d3d87ecc28ded3b",
+          "codec": "ogg",
+          "integratedLufs": -23.99,
+          "truePeakDbtp": -2.98,
+          "creditsId": "atmo_fire_stove"
+        },
+        {
+          "id": "fire_forest",
+          "title": {
+            "ru": "Костёр в лесу",
+            "en": "Forest campfire"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_fire_forest.ogg",
+          "version": 1,
+          "durationMs": 54070,
+          "byteSize": 1223184,
+          "sha256": "5690b056b77283254ba423de84a0c6eb14b4e7fc625dab0c3419e6f586e9891b",
+          "codec": "ogg",
+          "integratedLufs": -24.08,
+          "truePeakDbtp": -2.22,
+          "creditsId": "atmo_fire_forest"
+        }
+      ]
+    },
+    {
+      "id": "atmo_heavy_rain",
+      "title": {
+        "ru": "Приглушённый дождь",
+        "en": "Soft & Muffled Rain"
+      },
+      "iconKey": "heavy_rain",
+      "sortOrder": 6,
+      "defaultVariantId": "heavy_rain_steady",
+      "variants": [
+        {
+          "id": "heavy_rain_steady",
+          "title": {
+            "ru": "Спокойный ровный дождь",
+            "en": "Steady calm rain"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_heavy_rain_steady.ogg",
+          "version": 1,
+          "durationMs": 56280,
+          "byteSize": 1041593,
+          "sha256": "28965a6f1c4e801d82cc2ff6504a3d3f15c6c96f95e3c30c9a8edec0a2d23d37",
+          "codec": "ogg",
+          "integratedLufs": -24.35,
+          "truePeakDbtp": -8.61,
+          "creditsId": "atmo_heavy_rain_steady"
+        },
+        {
+          "id": "heavy_rain_window",
+          "title": {
+            "ru": "Приглушённый дождь за окном",
+            "en": "Muffled rain outside"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_heavy_rain_window.ogg",
+          "version": 1,
+          "durationMs": 48297,
+          "byteSize": 600041,
+          "sha256": "798a697959cbf8dc6c9671e2e0a8f469643aa6e1e0e732d3e62e2546462e330e",
+          "codec": "ogg",
+          "integratedLufs": -24.31,
+          "truePeakDbtp": -8.81,
+          "creditsId": "atmo_heavy_rain_window"
+        }
+      ]
+    },
+    {
+      "id": "atmo_wind",
+      "title": {
+        "ru": "Мягкий ветер",
+        "en": "Gentle Wind"
+      },
+      "iconKey": "wind",
+      "sortOrder": 7,
+      "defaultVariantId": "wind_leaves",
+      "variants": [
+        {
+          "id": "wind_leaves",
+          "title": {
+            "ru": "Мягкий ветер в кронах",
+            "en": "Soft wind in leaves"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_wind_leaves.ogg",
+          "version": 1,
+          "durationMs": 61750,
+          "byteSize": 1159831,
+          "sha256": "9a9f78da2bea10362ed755e636bf6134816504cbe0ee29c146dbb65f0679fcee",
+          "codec": "ogg",
+          "integratedLufs": -24.07,
+          "truePeakDbtp": -2.43,
+          "creditsId": "atmo_wind_leaves"
+        },
+        {
+          "id": "wind_breeze",
+          "title": {
+            "ru": "Вечерний лёгкий бриз",
+            "en": "Gentle evening breeze"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_wind_breeze.ogg",
+          "version": 1,
+          "durationMs": 60040,
+          "byteSize": 726256,
+          "sha256": "bc10ce242545dbf94f19b1036c1688ce1e8ef51846b4de5d80613f66288caecf",
+          "codec": "ogg",
+          "integratedLufs": -24.08,
+          "truePeakDbtp": -7.65,
+          "creditsId": "atmo_wind_breeze"
+        }
+      ]
+    },
+    {
+      "id": "atmo_river",
+      "title": {
+        "ru": "Река",
+        "en": "Forest River"
+      },
+      "iconKey": "river",
+      "sortOrder": 8,
+      "defaultVariantId": "river_forest",
+      "variants": [
+        {
+          "id": "river_forest",
+          "title": {
+            "ru": "Лесной ручей",
+            "en": "Forest brook"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_river_forest.ogg",
+          "version": 1,
+          "durationMs": 55220,
+          "byteSize": 916363,
+          "sha256": "9a2af842631a4a92129bbcae883c9f75b3571aaaced980fdce1a2143c999aaa0",
+          "codec": "ogg",
+          "integratedLufs": -24.06,
+          "truePeakDbtp": -3.08,
+          "creditsId": "atmo_river_forest"
+        },
+        {
+          "id": "river_close",
+          "title": {
+            "ru": "Спокойное течение",
+            "en": "Close stream water"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_river_close.ogg",
+          "version": 1,
+          "durationMs": 27380,
+          "byteSize": 695406,
+          "sha256": "3c9eed2cd9abfd4af57c99d2e34b6994d6b7cbd11f4fd31fca3d24e02e530f70",
+          "codec": "ogg",
+          "integratedLufs": -24.25,
+          "truePeakDbtp": -2.49,
+          "creditsId": "atmo_river_close"
+        }
+      ]
+    },
+    {
+      "id": "atmo_summer_night",
+      "title": {
+        "ru": "Летняя ночь",
+        "en": "Summer Night"
+      },
+      "iconKey": "night",
+      "sortOrder": 9,
+      "defaultVariantId": "night_village",
+      "variants": [
+        {
+          "id": "night_village",
+          "title": {
+            "ru": "Ночные сверчки в саду",
+            "en": "Quiet garden crickets"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_night_village.ogg",
+          "version": 1,
+          "durationMs": 55070,
+          "byteSize": 1135322,
+          "sha256": "1d2369f76f8d386c8df7c8e1fa5e9d2081ab4216c5a411416f5e8b164176f506",
+          "codec": "ogg",
+          "integratedLufs": -24.01,
+          "truePeakDbtp": -10.5,
+          "creditsId": "atmo_night_village"
+        },
+        {
+          "id": "night_forest",
+          "title": {
+            "ru": "Тёплый ночной лес",
+            "en": "Summer night forest"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_night_forest.ogg",
+          "version": 1,
+          "durationMs": 61490,
+          "byteSize": 1306296,
+          "sha256": "d27287416a1db5336c124864d36bc197ac6ee04787d469e36517c815bdb6fff8",
+          "codec": "ogg",
+          "integratedLufs": -24.2,
+          "truePeakDbtp": -9.79,
+          "creditsId": "atmo_night_forest"
+        }
+      ]
+    },
+    {
+      "id": "atmo_thunder",
+      "title": {
+        "ru": "Далёкий гром",
+        "en": "Distant Thunder"
+      },
+      "iconKey": "thunder",
+      "sortOrder": 10,
+      "defaultVariantId": "thunder_distant",
+      "variants": [
+        {
+          "id": "thunder_distant",
+          "title": {
+            "ru": "Далёкие мягкие раскаты",
+            "en": "Distant soft rolling thunder"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_thunder_distant.ogg",
+          "version": 1,
+          "durationMs": 29360,
+          "byteSize": 490205,
+          "sha256": "a885fcb2ed47bb6e9ba56985a00792c920a36f1eee074ed55de7f927ed9bffa1",
+          "codec": "ogg",
+          "integratedLufs": -24.36,
+          "truePeakDbtp": -2.12,
+          "creditsId": "atmo_thunder_distant"
+        },
+        {
+          "id": "thunder_rain",
+          "title": {
+            "ru": "Тихий дождь и гром вдалеке",
+            "en": "Light rain with distant thunder"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_thunder_rain.ogg",
+          "version": 1,
+          "durationMs": 28040,
+          "byteSize": 559120,
+          "sha256": "78f8777402800addeb92cbbf874619b04bf8a10b7f4d0d2fd31322042463a03b",
+          "codec": "ogg",
+          "integratedLufs": -24.15,
+          "truePeakDbtp": -3.38,
+          "creditsId": "atmo_thunder_rain"
+        }
+      ]
+    },
+    {
+      "id": "atmo_bamboo",
+      "title": {
+        "ru": "Колокольчики",
+        "en": "Wind Chimes"
+      },
+      "iconKey": "bamboo",
+      "sortOrder": 11,
+      "defaultVariantId": "bamboo_chimes",
+      "variants": [
+        {
+          "id": "bamboo_chimes",
+          "title": {
+            "ru": "Колокольчики и чаша",
+            "en": "Soft chimes & bowl"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_bamboo_chimes.ogg",
+          "version": 1,
+          "durationMs": 54770,
+          "byteSize": 687207,
+          "sha256": "ae97c61c9e5c5d7c0f703b4a2ba288b6294d9979832de7769cde4f61110d4e11",
+          "codec": "ogg",
+          "integratedLufs": -23.92,
+          "truePeakDbtp": -10.69,
+          "creditsId": "atmo_bamboo_chimes"
+        },
+        {
+          "id": "bamboo_koshi",
+          "title": {
+            "ru": "Металлические трубочки (Коши)",
+            "en": "Metal tube chimes (Koshi)"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_bamboo_koshi.ogg",
+          "version": 1,
+          "durationMs": 43010,
+          "byteSize": 886074,
+          "sha256": "a9ecf04e2a7b9a98bcd9fe7e82af5b4d063d0c11eecf75b6961eb107d024d383",
+          "codec": "ogg",
+          "integratedLufs": -24.05,
+          "truePeakDbtp": -2.62,
+          "creditsId": "atmo_bamboo_koshi"
+        }
+      ]
+    },
+    {
+      "id": "atmo_bowl",
+      "title": {
+        "ru": "Поющая чаша",
+        "en": "Singing Bowl"
+      },
+      "iconKey": "bowl",
+      "sortOrder": 12,
+      "defaultVariantId": "bowl_deep",
+      "variants": [
+        {
+          "id": "bowl_deep",
+          "title": {
+            "ru": "Непальская поющая чаша (F4)",
+            "en": "Hand-forged singing bowl"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_bowl_deep.ogg",
+          "version": 1,
+          "durationMs": 19610,
+          "byteSize": 354213,
+          "sha256": "cfa23dd0ec5f47e69f9e1e68dc68408ad7abfee0cca110615cf964b1e2f6872c",
+          "codec": "ogg",
+          "integratedLufs": -23.94,
+          "truePeakDbtp": -9.62,
+          "creditsId": "atmo_bowl_deep"
+        },
+        {
+          "id": "bowl_warm",
+          "title": {
+            "ru": "Плавное пение тибетской чаши",
+            "en": "Rubbed Tibetan singing bowl"
+          },
+          "url": "https://github.com/SergeiAwake/Luna-Content/releases/download/atmospheres-v1/atmo_bowl_warm.ogg",
+          "version": 1,
+          "durationMs": 22500,
+          "byteSize": 405341,
+          "sha256": "ce4bfdf7a4780fb23ca046488821ce12453b4273d5cbf98a67b6b122ebfd4a1d",
+          "codec": "ogg",
+          "integratedLufs": -23.93,
+          "truePeakDbtp": -13.99,
+          "creditsId": "atmo_bowl_warm"
+        }
+      ]
+    }
+  ]
+}
