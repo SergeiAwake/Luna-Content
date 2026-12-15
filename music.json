@@ -63,6 +63,38 @@
       "audioUrl": "https://github.com/SergeiAwake/Luna-Content/releases/download/music-v1/music_permafrost.mp3",
       "durationMinutes": 14,
       "isLanguageAgnostic": true
+    },
+    {
+      "id": "music_dawn_after_storm",
+      "contentType": "SOUNDSCAPE",
+      "title": {
+        "ru": "Рассвет после грозы",
+        "en": "Dawn After the Storm"
+      },
+      "subtitle": {
+        "ru": "Luna Original · 13 мин",
+        "en": "Luna Original · 13 min"
+      },
+      "imageUrl": "",
+      "audioUrl": "https://github.com/SergeiAwake/Luna-Content/releases/download/music-v1/music_dawn_after_storm.mp3",
+      "durationMinutes": 13,
+      "isLanguageAgnostic": true
+    },
+    {
+      "id": "music_monastic_silence",
+      "contentType": "SOUNDSCAPE",
+      "title": {
+        "ru": "Тишина камня",
+        "en": "Monastic Stone Silence"
+      },
+      "subtitle": {
+        "ru": "Luna Original · 13 мин",
+        "en": "Luna Original · 13 min"
+      },
+      "imageUrl": "",
+      "audioUrl": "https://github.com/SergeiAwake/Luna-Content/releases/download/music-v1/music_monastic_silence.mp3",
+      "durationMinutes": 13,
+      "isLanguageAgnostic": true
     }
   ]
 }

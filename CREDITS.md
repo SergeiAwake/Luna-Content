@@ -19,6 +19,8 @@ CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 - **The Dark Glow of the Mountains** — Chris Zabriskie · CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) · Источник: https://archive.org/details/The_Dark_Glow_of_the_Mountains-10049 · Изменения: DC removal, constant-gain loudness normalization to -22.5 LUFS-I, MP3 192k 48kHz encoding
 - **Shadows and Dust** — Scott Buckley · CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) · Источник: https://www.scottbuckley.com.au/library/shadows-and-dust/ · Изменения: Seamless 16s equal-power extension to 12+ min, DC removal, constant-gain loudness normalization to -22.5 LUFS-I, MP3 192k 48kHz encoding
 - **Permafrost** — Scott Buckley · CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) · Источник: https://www.scottbuckley.com.au/library/permafrost/ · Изменения: Seamless 16s equal-power extension to 12+ min, DC removal, constant-gain loudness normalization to -22.5 LUFS-I, MP3 192k 48kHz encoding
+- **Dawn After the Storm** — Luna Original · Suno Pro Commercial (Owned) (https://suno.com/terms) · Источник: https://suno.com/song/732658b6-e6bf-4da9-ad88-3b83676120e5 · Изменения: Seamless dip splicing (two internal fade dips), DC removal, constant-gain loudness normalization to -22.5 LUFS-I, MP3 192k 48kHz encoding
+- **Monastic Stone Silence** — Luna Original · Suno Pro Commercial (Owned) (https://suno.com/terms) · Источник: https://suno.com/song/e6eb113d-5eb9-4331-ac89-01f91a8fde84 · Изменения: Gentle 1s/3s edge cosine fades, DC removal, constant-gain loudness normalization to -22.5 LUFS-I, MP3 192k 48kHz encoding
 
 ## Атмосферы
 
