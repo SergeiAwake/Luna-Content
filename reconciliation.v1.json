@@ -1,0 +1,466 @@
+{
+  "practices": [
+    {
+      "id": "med_reconciliation_1",
+      "title": {
+        "ru": "Простое спасибо",
+        "en": "A Simple Thank You"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Примирение · 3 мин",
+        "en": "Reconciliation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 3,
+      "epochId": 0,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-1-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-1-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_reconciliation_2",
+      "title": {
+        "ru": "То, о чём мы когда-то мечтали",
+        "en": "What We Once Dreamed Of"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Примирение · 5 мин",
+        "en": "Reconciliation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 5,
+      "epochId": 1,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-2-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-2-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_reconciliation_3",
+      "title": {
+        "ru": "Слова, которые мы говорим себе",
+        "en": "The Words We Tell Ourselves"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Примирение · 7 мин",
+        "en": "Reconciliation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 7,
+      "epochId": 2,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-3-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-3-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_reconciliation_4",
+      "title": {
+        "ru": "Когда я слишком строг к себе",
+        "en": "When I Am Too Hard on Myself"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Примирение · 10 мин",
+        "en": "Reconciliation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 10,
+      "epochId": 3,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-4-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-4-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_reconciliation_5a",
+      "title": {
+        "ru": "Когда я перебиваю",
+        "en": "When I Interrupt"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Примирение · 12 мин",
+        "en": "Reconciliation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 12,
+      "epochId": 4,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-5a-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-5a-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_reconciliation_5b",
+      "title": {
+        "ru": "Когда я соглашаюсь из вежливости",
+        "en": "When I Agree Out of Politeness"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Примирение · 12 мин",
+        "en": "Reconciliation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 12,
+      "epochId": 4,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-5b-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-5b-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_reconciliation_5c",
+      "title": {
+        "ru": "Когда я говорю резко",
+        "en": "When I Speak Harshly"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Примирение · 12 мин",
+        "en": "Reconciliation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 12,
+      "epochId": 4,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-5c-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-5c-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_reconciliation_5d",
+      "title": {
+        "ru": "Когда я додумываю за другого",
+        "en": "When I Assume for Someone Else"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Примирение · 12 мин",
+        "en": "Reconciliation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 12,
+      "epochId": 4,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-5d-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-5d-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_reconciliation_6",
+      "title": {
+        "ru": "Я с тобой",
+        "en": "I Am With You"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Примирение · 15 мин",
+        "en": "Reconciliation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 15,
+      "epochId": 5,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-6-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-6-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_reconciliation_7",
+      "title": {
+        "ru": "Четыре фразы",
+        "en": "The Four Phrases"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Примирение · 20 мин",
+        "en": "Reconciliation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 20,
+      "epochId": 6,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-7-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-7-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    },
+    {
+      "id": "med_reconciliation_8",
+      "title": {
+        "ru": "Хоопонопоно",
+        "en": "Ho'oponopono"
+      },
+      "contentType": "MEDITATION",
+      "description": {
+        "ru": "Примирение · 25 мин",
+        "en": "Reconciliation · Russian audio"
+      },
+      "imageUrl": "",
+      "durationMinutes": 25,
+      "epochId": 7,
+      "voiceVariants": [
+        {
+          "gender": "female",
+          "title": {
+            "ru": "Женский голос",
+            "en": "Female voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-8-female.mp3",
+            "en": null
+          }
+        },
+        {
+          "gender": "male",
+          "title": {
+            "ru": "Мужской голос",
+            "en": "Male voice"
+          },
+          "audioUrl": {
+            "ru": "https://github.com/SergeiAwake/Luna-Content/releases/download/recon-ru-v1/recon-ru-8-male.mp3",
+            "en": null
+          }
+        }
+      ],
+      "availableLanguages": [
+        "ru"
+      ]
+    }
+  ]
+}
